@@ -1,4 +1,4 @@
-Crear rama 'Feature.04' partiendo de 'Develop'
+Hacer Fetch del proyecto antes de crear la rama 'Feature.04' partiendo de 'Develop'
 
 En la clase **Point** se creará el método:
 
