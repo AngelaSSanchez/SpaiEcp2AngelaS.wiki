@@ -1,0 +1,1 @@
+Hacer Fetch del proyecto antes de crear la rama 'Feature.06' partiendo de 'develop'.
