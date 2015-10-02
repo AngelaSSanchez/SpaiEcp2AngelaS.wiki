@@ -7,3 +7,4 @@ El método _multiplicaIntPunto(int i)_ calculará las coordenadas de un objeto P
 
 En la clase **Fraction** se creará el método _menorFraccion(Fraction f)_ que dada una fracción pasada por parámetro calculará cual es la menor de ellas.
   
+Hacer commit y push al finalizar las modificaciones en cada una de las clases
