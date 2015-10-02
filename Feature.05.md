@@ -4,6 +4,8 @@ En esta rama se creará un nuevo método _media()_ para la clase **DecimalCollec
 
 En la clase **Fraction** el método a crear será el método _multiplicarFraccion(Fraction f)_ que calculará el producto de la fracción de la clase y la que se pasa por parámetro.
 
+Hacer commit y push al finalizar las modificaciones en cada una de las clases
+
 
 
      
